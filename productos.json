@@ -1,6 +1,6 @@
 [
   {
-    "id": "DV-087",
+    "id": "DV-099 TALLA 42",
     "modelo": "Ja 3 'Coconut Milk'",
     "marca": "Nike",
     "precio": 195,
@@ -10,7 +10,7 @@
     "estado": "9.9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-098 TALLA 44",
     "modelo": "kyrie 7 Preheat 'Expressions'",
     "marca": "Nike",
     "precio": 135,
@@ -20,7 +20,7 @@
     "estado": "8.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-097 TALLA 41",
     "modelo": "Spawn 3 CLRSHFT 'White/Blue'",
     "marca": "Under Armour",
     "precio": 135,
@@ -30,7 +30,7 @@
     "estado": "9.3/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-096 TALLA 45",
     "modelo": "Air Zoom G.T. Hustle 2 'White/black'",
     "marca": "Nike",
     "precio": 130,
@@ -38,9 +38,9 @@
     "imagen": "imagenes/gthustle2tail45.jpg",
     "nuevo": true,
     "estado": "9.5/10"
-  },  
+  },
   {
-    "id": "DV-087",
+    "id": "DV-095 TALLA 41",
     "modelo": "Anthony Edwars 1 Low 'Pink'",
     "marca": "Adidas",
     "precio": 190,
@@ -50,7 +50,7 @@
     "estado": "9.9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-094 TALLA 44.5",
     "modelo": "Spawn 4  'Printed'",
     "marca": "Under Armour",
     "precio": 130,
@@ -60,7 +60,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-093 TALLA 44",
     "modelo": "Kyrie 5 'Have a Nike Day'",
     "marca": "Nike",
     "precio": 135,
@@ -70,7 +70,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-092 TALLA 44",
     "modelo": "D.O.N. Issue #4 'Dream It'",
     "marca": "Adidas",
     "precio": 135,
@@ -80,7 +80,7 @@
     "estado": "9.8/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-091 TALLA 44.5",
     "modelo": "Anatomix Spawn 2",
     "marca": "Under Armour",
     "precio": 135,
@@ -88,9 +88,9 @@
     "imagen": "imagenes/anatomixspawn2tail44.5.jpg",
     "nuevo": true,
     "estado": "9.8/10"
-  },  
+  },
   {
-    "id": "DV-087",
+    "id": "DV-090 TALLA 42.5",
     "modelo": "Dame 3 'On Tour'",
     "marca": "Adidas",
     "precio": 125,
@@ -99,13 +99,8 @@
     "nuevo": true,
     "estado": "8.7/10"
   },
-
-
-
-
-
   {
-    "id": "DV-087",
+    "id": "DV-089 TALLA 42",
     "modelo": "Kobe 11 Elite Low 'Custom NikeId'",
     "marca": "Nike",
     "precio": 0,
@@ -115,7 +110,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-088 TALLA 43",
     "modelo": "Kyrie Infinity 'Mother Nature & Father Time'",
     "marca": "Nike",
     "precio": 135,
@@ -125,7 +120,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-087 TALLA 43",
     "modelo": "Kobe A.D. 'Black Toe'",
     "marca": "Nike",
     "precio": 135,
@@ -135,7 +130,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-086 TALLA 43",
     "modelo": "Curry 6 'Heart of the Town'",
     "marca": "Under Armour",
     "precio": 130,
@@ -143,9 +138,9 @@
     "imagen": "imagenes/curry6heartredtail43.jpg",
     "nuevo": true,
     "estado": "9/10"
-  },  
+  },
   {
-    "id": "DV-087",
+    "id": "DV-085 TALLA 42.5",
     "modelo": "Kyrie 6 'Shot Clock'",
     "marca": "Nike",
     "precio": 135,
@@ -155,7 +150,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-084 TALLA 42",
     "modelo": "Kyrie Infinity 'Amethyst Wave'",
     "marca": "Nike",
     "precio": 135,
@@ -165,7 +160,7 @@
     "estado": "9.8/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-083 TALLA 44",
     "modelo": "Jordan React Elevation",
     "marca": "Nike",
     "precio": 130,
@@ -175,7 +170,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-082 TALLA 42.5",
     "modelo": "Kyrie Infinity 'Fire and Ice'",
     "marca": "Nike",
     "precio": 135,
@@ -185,7 +180,7 @@
     "estado": "9.8/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-081 TALLA 44",
     "modelo": "LeBron 14 'Bred'",
     "marca": "Nike",
     "precio": 130,
@@ -195,7 +190,7 @@
     "estado": "9.8/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-080 TALLA 42",
     "modelo": "Kobe 4 'Carpe Diem'",
     "marca": "Nike",
     "precio": 165,
@@ -205,7 +200,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-079 TALLA 41",
     "modelo": "Ja 3 'Spooky Season'",
     "marca": "Nike",
     "precio": 0,
@@ -215,7 +210,7 @@
     "estado": "9.9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-078 TALLA 42",
     "modelo": "Kyrie Flytrap 4 'Black White'",
     "marca": "Nike",
     "precio": 130,
@@ -225,7 +220,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-077 TALLA 43",
     "modelo": "Dame 6 'Ruthless'",
     "marca": "Nike",
     "precio": 130,
@@ -235,7 +230,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-076 TALLA 41",
     "modelo": "Kevin Durand Trey 5 VIII 'White Royal'",
     "marca": "Nike",
     "precio": 130,
@@ -245,7 +240,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-075 TALLA 42",
     "modelo": "Jordan Jumpman Diamond Low PF 'White Mismatch' ",
     "marca": "Nike",
     "precio": 110,
@@ -255,7 +250,7 @@
     "estado": "9./10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-074 TALLA 43",
     "modelo": "Zoom Freak 3 'Project 34'",
     "marca": "Nike",
     "precio": 115,
@@ -266,7 +261,7 @@
     "tieneDetalle": true
   },
   {
-    "id": "DV-087",
+    "id": "DV-073 TALLA 43",
     "modelo": "Giannis Immortality 3 '5 THE HARD WAY' ",
     "marca": "Nike",
     "precio": 135,
@@ -276,7 +271,7 @@
     "estado": "9.3/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-072 TALLA 42.5",
     "modelo": "PG 4 'USA'",
     "marca": "Nike",
     "precio": 135,
@@ -286,7 +281,7 @@
     "estado": "9.7/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-071 TALLA 39",
     "modelo": "Way of Wade All City 11 'Sunrise'",
     "marca": "Li-Ning",
     "precio": 115,
@@ -296,7 +291,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-070 TALLA 42",
     "modelo": "Curry 12 'What The Bay'",
     "marca": "Under Armour",
     "precio": 135,
@@ -306,7 +301,7 @@
     "estado": "9.7/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-069 TALLA 40.5",
     "modelo": "LeBron Soldier 14 'Lakers'",
     "marca": "Nike",
     "precio": 130,
@@ -316,7 +311,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-068 TALLA 44",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
     "marca": "Nike",
     "precio": 130,
@@ -326,7 +321,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-067 TALLA 43",
     "modelo": "Kyrie Infinity 'Amethyst Wave'",
     "marca": "Nike",
     "precio": 130,
@@ -336,7 +331,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-066 TALLA 43",
     "modelo": "Harden vol.3 'Supernova'",
     "marca": "Adidas",
     "precio": 120,
@@ -346,7 +341,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-065 TALLA 43",
     "modelo": "Jordan One Take 5 'Anthracite Taxi'",
     "marca": "Nike",
     "precio": 120,
@@ -356,7 +351,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-064 TALLA 43",
     "modelo": "Kyrie Infinity 'Fire and Ice'",
     "marca": "Nike",
     "precio": 130,
@@ -366,7 +361,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-063 TALLA 42.5",
     "modelo": "Kyrie Infinity 'Future Past'",
     "marca": "Nike",
     "precio": 130,
@@ -376,17 +371,17 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-062 TALLA 42.5",
     "modelo": "Sonic 9 Team Low 'White Prism Pink'",
     "marca": "Li-Ning",
     "precio": 100,
     "tallas": [42.5],
     "imagen": "imagenes/sonic9tail42.jpg",
-    "nuevo":false,
+    "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-061 TALLA 42",
     "modelo": "Air Jordan 35 DNA",
     "marca": "Nike",
     "precio": 100,
@@ -396,7 +391,7 @@
     "estado": "8.5/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-060 TALLA 42",
     "modelo": "Kyrie Infinity 'Future Past'",
     "marca": "Nike",
     "precio": 130,
@@ -406,7 +401,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-087",
+    "id": "DV-059 TALLA 40",
     "modelo": "Jie Ao 'Angel'",
     "marca": "Li-Ning",
     "precio": 95,
@@ -416,7 +411,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-085",
+    "id": "DV-058 TALLA 42.5",
     "modelo": "Kevin Durand 11 'Still KD'",
     "marca": "Nike",
     "precio": 120,
@@ -426,7 +421,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-084",
+    "id": "DV-057 TALLA 44",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
     "marca": "Nike",
     "precio": 130,
@@ -436,17 +431,17 @@
     "estado": "9.7/10"
   },
   {
-    "id": "DV-083",
+    "id": "DV-056 TALLA 41",
     "modelo": "Kyrie Flytrap 3 'South Beach'",
     "marca": "Nike",
     "precio": 120,
     "tallas": [41],
     "imagen": "imagenes/kyriflytbeach41.jpg",
-    "nuevo":  false,
+    "nuevo": false,
     "estado": "9.7/10"
   },
   {
-    "id": "DV-082",
+    "id": "DV-055 TALLA 43",
     "modelo": "Kyrie 5 'Just Do It'",
     "marca": "Nike",
     "precio": 130,
@@ -456,7 +451,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-081",
+    "id": "DV-054 TALLA 43",
     "modelo": "Jordan Fly Lockdown PFX",
     "marca": "Nike",
     "precio": 130,
@@ -466,7 +461,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-080",
+    "id": "DV-053 TALLA 42.5",
     "modelo": "Kyrie Infinity 'Future Past'",
     "marca": "Nike",
     "precio": 130,
@@ -476,7 +471,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-077",
+    "id": "DV-052 TALLA 43",
     "modelo": "AlphaDunk 'Pure Magic'",
     "marca": "Nike",
     "precio": 115,
@@ -486,7 +481,7 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-075",
+    "id": "DV-051 TALLA 43",
     "modelo": "BadFive 2 Low 'Rice White Multi' ",
     "marca": "Li-Ning",
     "precio": 110,
@@ -496,7 +491,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-074",
+    "id": "DV-050 TALLA 43",
     "modelo": "Way of Wade All City 8 'Lite'",
     "marca": "Li-Ning",
     "precio": 110,
@@ -506,7 +501,7 @@
     "estado": "9/10"
   },
   {
-    "id": "DV-072",
+    "id": "DV-049 TALLA 42",
     "modelo": "Air Foampositte One 'Phoenix Suns'",
     "marca": "Nike",
     "precio": 110,
@@ -516,7 +511,7 @@
     "estado": "8/10"
   },
   {
-    "id": "DV-070",
+    "id": "DV-048 TALLA 41",
     "modelo": "Alien High 'Red-Blue'",
     "marca": "Anta",
     "precio": 75,
@@ -526,95 +521,87 @@
     "estado": "8/10"
   },
   {
-    "id": "DV-069",
+    "id": "DV-047 TALLA 41",
     "modelo": "Harden Vol. 8 'White Navy Blue'",
     "marca": "Adidas",
-    "precio": 175,
-    "precioAnterior": 190,
+    "precio": 190,
     "tallas": [41],
     "imagen": "imagenes/hardevol841.jpg",
     "nuevo": false,
     "estado": "9.9/10"
   },
   {
-    "id": "DV-067",
+    "id": "DV-046 TALLA 44",
     "modelo": "Giannis Immortality 3 'Smoothie' ",
     "marca": "Nike",
-    "precio": 145,
-    "precioAnterior":160,
+    "precio": 160,
     "tallas": [44],
     "imagen": "imagenes/giannis3soti44.jpg",
     "nuevo": false,
     "estado": "9.9/10"
   },
   {
-    "id": "DV-064",
+    "id": "DV-045 TALLA 43",
     "modelo": "BadFive 3 'White Orange'",
     "marca": "Li-Ning",
-    "precio": 120,
-    "precioAnterior":135,
+    "precio": 135,
     "tallas": [43],
     "imagen": "imagenes/badfive343.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-061",
+    "id": "DV-044 TALLA 43",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior": 145,
+    "precio": 145,
     "tallas": [43],
     "imagen": "imagenes/kyrieinfynewyear44.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-060",
+    "id": "DV-043 TALLA 44",
     "modelo": "Kyrie Infinity 'South Beach'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [44],
     "imagen": "imagenes/kyriesoutbeachinfy44.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-059",
+    "id": "DV-042 TALLA 42.5",
     "modelo": "Kyrie Flytrap 4 'Black Cool Grey'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [42.5],
     "imagen": "imagenes/kyrieflygomacara42medio.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-058",
+    "id": "DV-041 TALLA 40",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
     "marca": "Nike",
-    "precio": 120,
-    "precioAnterior":140,
+    "precio": 140,
     "tallas": [40],
     "imagen": "imagenes/kyrieinfynewyear40.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-057",
+    "id": "DV-040 TALLA 41",
     "modelo": "Kyrie Flytrap 4 'White'",
     "marca": "Nike",
-    "precio": 120,
-    "precioAnterior":140,
+    "precio": 140,
     "tallas": [41],
     "imagen": "imagenes/kyrieflywhite41.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-056",
+    "id": "DV-039 TALLA 44",
     "modelo": "Kobe 6 'Draft Day'",
     "marca": "Nike",
     "precio": 0,
@@ -624,419 +611,380 @@
     "estado": "9.5/10"
   },
   {
-    "id": "DV-055",
+    "id": "DV-038 TALLA 41",
     "modelo": "Anthony Edwars 1 'Best of Adi'",
     "marca": "Adidas",
-    "precio": 195,
-    "precioAnterior":220,
+    "precio": 220,
     "tallas": [41],
     "imagen": "imagenes/ae1white41.jpg",
     "nuevo": false,
     "estado": "9.9/10"
   },
   {
-    "id": "DV-054",
+    "id": "DV-037 TALLA 42.5",
     "modelo": "Curry Fox 1 'Lexington'",
     "marca": "Under Armour",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [42.5],
     "imagen": "imagenes/fox142medio.jpg",
     "nuevo": false,
     "estado": "9.9/10"
   },
   {
-    "id": "DV-052",
+    "id": "DV-036 TALLA 43",
     "modelo": "Kyrie Infinity 'Future Past'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [43],
     "imagen": "imagenes/kyrieinfy43future.jpg",
     "nuevo": false,
     "estado": "9.7/10"
   },
   {
-    "id": "DV-051",
+    "id": "DV-035 TALLA 42.5",
     "modelo": "Air Jordan 36 Gc 'Year of The Tiger'",
     "marca": "Nike",
-    "precio": 145,
-    "precioAnterior":165,
+    "precio": 165,
     "tallas": [42.5],
     "imagen": "imagenes/jordan36thetiger42.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-049",
+    "id": "DV-034 TALLA 42",
     "modelo": "Kyrie Flytrap 2 'Hyper Pink'",
     "marca": "Nike",
-    "precio": 125,
-    "precioAnterior":145,
+    "precio": 145,
     "tallas": [42],
     "imagen": "imagenes/kyriefly2pink42.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-048",
+    "id": "DV-033 TALLA 42",
     "modelo": "Klay Thompson 3 'Team White Blue'",
     "marca": "Anta",
-    "precio": 90,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [42],
     "imagen": "imagenes/klay3whblue42.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-044",
+    "id": "DV-032 TALLA 41",
     "modelo": "Pioneer Spirit 6 'Multicolor'",
     "marca": "Li-Ning",
-    "precio": 90,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [41],
     "imagen": "imagenes/pionerspir6.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-043",
+    "id": "DV-031 TALLA 44",
     "modelo": "Kobe 4 Protro 'Philly'",
     "marca": "Nike",
-    "precio": 150,
-    "precioAnterior":165,
+    "precio": 165,
     "tallas": [44],
     "imagen": "imagenes/kobe4phlly.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-042",
+    "id": "DV-030 TALLA 44",
     "modelo": "Jordan 36 'Psychic Energy'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [44],
     "imagen": "imagenes/jordan36piysi.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-041",
+    "id": "DV-029 TALLA 40",
     "modelo": "Kobe 4 Protro 'Mambacita GiGi'",
     "marca": "Nike",
-    "precio": 145,
-    "precioAnterior":170,
+    "precio": 170,
     "tallas": [40],
     "imagen": "imagenes/kobe4mambacita40.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-039",
+    "id": "DV-028 TALLA 42.5",
     "modelo": "Kevin Durand 14 'Home'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":150,
+    "precio": 150,
     "tallas": [42.5],
     "imagen": "imagenes/kdhome425.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-036",
+    "id": "DV-027 TALLA 38",
     "modelo": "Children Pioneer Team 5",
     "marca": "Li-Ning",
-    "precio": 75,
-    "precioAnterior":95,
+    "precio": 95,
     "tallas": [38],
     "imagen": "imagenes/linigpione38.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-034",
+    "id": "DV-026 TALLA 42.5",
     "modelo": "KyBrid S2 'What The'",
     "marca": "Nike",
-    "precio": 100,
-    "precioAnterior":130,   
+    "precio": 130,
     "tallas": [42.5],
     "imagen": "imagenes/kybrid2swhat.jpg",
     "nuevo": false,
     "estado": "8/10"
   },
   {
-    "id": "DV-033",
+    "id": "DV-025 TALLA 42",
     "modelo": "Kobe AD NXT FF 'Vast Grey'",
     "marca": "Nike",
-    "precio": 120,
-    "precioAnterior":145,
+    "precio": 145,
     "tallas": [42],
     "imagen": "imagenes/kobeadnexxff42.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-032",
+    "id": "DV-024 TALLA 44",
     "modelo": "Kyrie 7 'Marfil Palido'",
     "marca": "Nike",
-    "precio": 145,
-    "precioAnterior":170,
+    "precio": 170,
     "tallas": [44],
     "imagen": "imagenes/kyriemarfil44.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-029",
+    "id": "DV-023 TALLA 44",
     "modelo": "LeBron XX",
     "marca": "Nike",
-    "precio": 115,
-    "precioAnterior":140,
+    "precio": 140,
     "tallas": [44],
     "imagen": "imagenes/lebro44mint.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-028",
+    "id": "DV-022 TALLA 44",
     "modelo": "Kobe 9 Elite Low Protro 'Moonwalker'",
     "marca": "Nike",
-    "precio": 140,
-    "precioAnterior":170,
+    "precio": 170,
     "tallas": [44],
     "imagen": "imagenes/kobeleitre9moon.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-027",
+    "id": "DV-021 TALLA 42",
     "modelo": "Kyrie Infinity 'Future Past'",
     "marca": "Nike",
-    "precio": 115,
-    "precioAnterior":130, 
+    "precio": 130,
     "tallas": [42],
     "imagen": "imagenes/kyriecelesinfi.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-026",
+    "id": "DV-020 TALLA 41",
     "modelo": "LeBron Witness 3 'Bred'",
     "marca": "Nike",
-    "precio": 100,
-    "precioAnterior":120,
+    "precio": 120,
     "tallas": [41],
     "imagen": "imagenes/lebrowit3.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-024",
+    "id": "DV-019 TALLA 42.5",
     "modelo": "Klay Thompson 9 'Christmas'",
     "marca": "Anta",
-    "precio": 100,
-    "precioAnterior":130,
+    "precio": 130,
     "tallas": [42.5],
     "imagen": "imagenes/kt9navi.jpg",
     "nuevo": false,
     "estado": "8.7/10"
   },
   {
-    "id": "DV-023",
+    "id": "DV-018 TALLA 45",
     "modelo": "Kobe 4 Protro 'Draft Day'",
     "marca": "Nike",
-    "precio": 150,
-    "precioAnterior":165,
+    "precio": 165,
     "tallas": [45],
     "imagen": "imagenes/kobe4draftd.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-022",
+    "id": "DV-017 TALLA 43",
     "modelo": "Kyrie Infinity 'Amethyst Wave'",
     "marca": "Nike",
-    "precio": 130,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [43],
     "imagen": "imagenes/kyrieamtensy.jpg",
     "nuevo": false,
     "estado": "8.5/10"
   },
   {
-    "id": "DV-021",
+    "id": "DV-016 TALLA 42",
     "modelo": "Sonic 5 'High Top Blue'",
     "marca": "Li-Ning",
-    "precio": 90,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [42],
     "imagen": "imagenes/sonic5galaxi.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-020",
+    "id": "DV-015 TALLA 42",
     "modelo": "Flash Lou Williams 3",
     "marca": "Peak",
-    "precio": 90,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [42],
     "imagen": "imagenes/louwili3.jpg",
     "nuevo": false,
     "estado": "9.6/10"
   },
   {
-    "id": "DV-019",
+    "id": "DV-014 TALLA 38.5",
     "modelo": "Shock Wave 5",
     "marca": "Anta",
-    "precio": 95,
-    "precioAnterior":120,
+    "precio": 120,
     "tallas": [38.5],
     "imagen": "imagenes/shockwa5.jpg",
     "nuevo": false,
     "estado": "9.7/10"
   },
   {
-    "id": "DV-017",
+    "id": "DV-013 TALLA 44",
     "modelo": "Kobe 5 Protro '2K Gamer'",
     "marca": "Nike",
-    "precio": 150,
-    "precioAnterior":165,
+    "precio": 165,
     "tallas": [44],
     "imagen": "imagenes/kobe2kgamer.jpg",
     "nuevo": false,
     "estado": "9.8/10"
   },
   {
-    "id": "DV-016",
+    "id": "DV-012 TALLA 44",
     "modelo": "Kyrie Flytrap 4 'White'",
     "marca": "Nike",
-    "precio": 110,
-    "precioAnterior":125,
+    "precio": 125,
     "tallas": [44],
     "imagen": "imagenes/kyriefly4wite.jpg",
     "nuevo": false,
     "estado": "8.5/10"
   },
   {
-    "id": "DV-015",
+    "id": "DV-011 TALLA 45",
     "modelo": "Kyrie Infinity 'Fire and Ice'",
     "marca": "Nike",
-    "precio": 100,
-    "precioAnterior":130,
+    "precio": 130,
     "tallas": [45],
     "imagen": "imagenes/kyriefirice.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
-
   {
-    "id": "DV-013",
+    "id": "DV-010 TALLA 43",
     "modelo": "Kobe Mamba Focus'",
     "marca": "Nike",
-    "precio": 85,
-    "precioAnterior":120,
+    "precio": 120,
     "tallas": [43],
     "imagen": "imagenes/kobemamsol.jpg",
     "nuevo": false,
     "estado": "8/10"
   },
   {
-    "id": "DV-012",
+    "id": "DV-009 TALLA 40",
     "modelo": "Kyrie Flytrap 4 'Crimson Pulse'",
     "marca": "Nike",
-    "precio": 95,
-    "precioAnterior":120,
+    "precio": 120,
     "tallas": [40],
     "imagen": "imagenes/kyriefly4mango.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-010",
+    "id": "DV-008 TALLA 43",
     "modelo": "Kyrie Flytrap 3 'South Beach'",
     "marca": "Nike",
-    "precio": 95,
-    "precioAnterior":125,
+    "precio": 125,
     "tallas": [43],
     "imagen": "imagenes/kyriefly3sou.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-009",
+    "id": "DV-007 TALLA 45",
     "modelo": "Kobe Mamba Focus 'Metallic Gold'",
     "marca": "Nike",
-    "precio": 80,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [45],
     "imagen": "imagenes/kobewhimam.jpg",
     "nuevo": false,
     "estado": "7/10"
   },
   {
-    "id": "DV-008",
+    "id": "DV-006 TALLA 43",
     "modelo": "Scoot Zeros",
     "marca": "Puma",
-    "precio": 95,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [43],
     "imagen": "imagenes/scootzerog.jpg",
     "nuevo": false,
     "estado": "9.9/10"
   },
   {
-    "id": "DV-007",
+    "id": "DV-005 TALLA 41",
     "modelo": "D'Rose 10 ",
     "marca": "Adidas",
-    "precio": 85,
-    "precioAnterior":100,
+    "precio": 100,
     "tallas": [41],
     "imagen": "imagenes/drose10na.jpg",
     "nuevo": false,
     "estado": "8.5/10"
   },
   {
-    "id": "DV-005",
+    "id": "DV-004 TALLA 43",
     "modelo": "Yushuai 15 'White Blue'",
     "marca": "Li-Ning",
-    "precio": 85,
-    "precioAnterior":100,
+    "precio": 100,
     "tallas": [43],
     "imagen": "imagenes/yushuai15b.jpg",
     "nuevo": false,
     "estado": "9/10"
   },
   {
-    "id": "DV-004",
+    "id": "DV-003 TALLA 44",
     "modelo": "LeBron 14 Low 'Light Bone'",
     "marca": "Nike",
-    "precio": 100,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [44],
     "imagen": "imagenes/lebron14low.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-003",
+    "id": "DV-002 TALLA 39",
     "modelo": "Kyrie 6 'Mom - Red'",
     "marca": "Nike",
-    "precio": 80,
-    "precioAnterior":115,
+    "precio": 115,
     "tallas": [39],
     "imagen": "imagenes/kyriemom6.jpg",
     "nuevo": false,
     "estado": "9.5/10"
   },
   {
-    "id": "DV-002",
+    "id": "DV-001 TALLA 37.5",
     "modelo": "Jordan XXXII 'Russ'",
     "marca": "Nike",
-    "precio": 50,
-    "precioAnterior":85,
+    "precio": 85,
     "tallas": [37.5],
     "imagen": "imagenes/jordan32.jpg",
     "nuevo": false,
@@ -1052,5 +1000,4 @@
     "imagen": "imagenes/pedidoperso.jpg",
     "tipo": "pedido"
   }
-
 ]
