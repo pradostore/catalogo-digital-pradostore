@@ -379,3 +379,141 @@ body {
     font-weight: bold;
     font-size: 1.2rem;
 }
+/* =========================================================================
+   BANNER BLACK FRIDAY (PROMO ESPECIAL)
+   ========================================================================= */
+.banner-black-friday {
+    width: calc(100% - 2rem);
+    max-width: 600px;
+    margin: 1.5rem auto 0 auto;
+    background: linear-gradient(145deg, #121212 0%, #230f13 50%, #121212 100%);
+    border: 1.5px solid #ff1744;
+    border-radius: 10px;
+    padding: 1.3rem 1rem;
+    text-align: center;
+    box-shadow: 0 6px 22px rgba(255, 23, 68, 0.25);
+}
+
+.bf-titulo-principal {
+    font-size: 1.75rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-shadow: 0 0 12px rgba(255, 23, 68, 0.6);
+    margin-bottom: 0.35rem;
+}
+
+.bf-subtitulo {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #ffa502;
+    margin-bottom: 0.4rem;
+}
+
+.bf-intro {
+    font-size: 0.88rem;
+    color: #dddddd;
+    margin-bottom: 1rem;
+}
+
+.bf-intro span {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.bf-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.bf-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #1a1a1a;
+    border: 1px solid #2e2e2e;
+    border-left: 3px solid #00ec60;
+    padding: 0.65rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #f1f1f1;
+    line-height: 1.3;
+}
+
+.bf-item strong {
+    color: #00ec60;
+    font-weight: 800;
+}
+
+.bf-item-medio {
+    border-left-color: #ff4757;
+}
+
+.bf-item-medio strong {
+    color: #ff4757;
+}
+
+.bf-item-top {
+    border-left-color: #ffa502;
+    background: linear-gradient(90deg, #241c10 0%, #1a1a1a 100%);
+}
+
+.bf-item-top strong {
+    color: #ffa502;
+}
+
+.bf-emoji {
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.bf-vigencia {
+    font-size: 0.78rem;
+    color: #cccccc;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px dashed #444;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    line-height: 1.4;
+}
+
+.bf-vigencia strong {
+    color: #ffffff;
+}
+
+/* Adaptación para pantalla grande de PC */
+@media (min-width: 1024px) {
+    .banner-black-friday {
+        max-width: 1368px;
+        margin: 1.5rem auto -0.5rem auto;
+        padding: 1.5rem 2rem;
+    }
+
+    .bf-titulo-principal {
+        font-size: 2.1rem;
+    }
+
+    .bf-subtitulo {
+        font-size: 1.1rem;
+    }
+
+    .bf-lista {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .bf-item {
+        font-size: 0.92rem;
+        padding: 0.85rem 1rem;
+    }
+
+    .bf-vigencia {
+        font-size: 0.85rem;
+    }
+}
