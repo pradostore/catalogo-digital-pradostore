@@ -486,34 +486,3 @@ body {
     color: #ffffff;
 }
 
-/* Adaptación para pantalla grande de PC */
-@media (min-width: 1024px) {
-    .banner-black-friday {
-        max-width: 1368px;
-        margin: 1.5rem auto -0.5rem auto;
-        padding: 1.5rem 2rem;
-    }
-
-    .bf-titulo-principal {
-        font-size: 2.1rem;
-    }
-
-    .bf-subtitulo {
-        font-size: 1.1rem;
-    }
-
-    .bf-lista {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1rem;
-    }
-
-    .bf-item {
-        font-size: 0.92rem;
-        padding: 0.85rem 1rem;
-    }
-
-    .bf-vigencia {
-        font-size: 0.85rem;
-    }
-}

@@ -1,5 +1,113 @@
 [
   {
+    "id": "DV-094 TALLA 43",
+    "modelo": "Kyrie Infinity 'Siren Red'",
+    "marca": "Nike",
+    "precio": 140,
+    "tallas": [43],
+    "imagen": "imagenes/kyinifinysirenredtaikl43.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-094 TALLA 40",
+    "modelo": "Kyrie Flytrap 4 'Bright Mango'",
+    "marca": "Nike",
+    "precio": 115,
+    "tallas": [40],
+    "imagen": "imagenes/kyriefly4masngo.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-094 TALLA 42.5",
+    "modelo": "Kyrie Infinity 'Mother Nature & Father Time'",
+    "marca": "Nike",
+    "precio": 135,
+    "tallas": [42.5],
+    "imagen": "imagenes/kyrieinifitymotheratael42medio.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+  {
+    "id": "DV-095 TALLA 44",
+    "modelo": "Scoot Zeros 'Georgia Peach'",
+    "marca": "Puma",
+    "precio": 115,
+    "tallas": [44],
+    "imagen": "imagenes/pumazero43gerogiapeach.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-094 TALLA 41",
+    "modelo": "Kyrie Infinity 'Fire and Ice'",
+    "marca": "Nike",
+    "precio": 125,
+    "tallas": [41],
+    "imagen": "imagenes/kyrieinfifireanicetaiil41.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+  {
+    "id": "DV-097 TALLA 42",
+    "modelo": "Jordan Why Not Zer0.6",
+    "marca": "Nike",
+    "precio": 100,
+    "tallas": [42],
+    "tieneDetalle":true,
+    "imagen": "imagenes/jorwhynot6.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+  {
+    "id": "DV-094 TALLA 43",
+    "modelo": "Kyrie Infinity 'Smoke and Mirrors'",
+    "marca": "Nike",
+    "precio": 125,
+    "tallas": [43],
+    "imagen": "imagenes/kyriinfinitesmokertail43.jpg",
+    "nuevo": true,
+    "estado": "9.5/10"
+  },
+  {
+    "id": "DV-098 TALLA 42.5",
+    "modelo": "D.O.N. Issue #3 'Team EE.UU'",
+    "marca": "Nike",
+    "precio": 115,
+    "tallas": [42.5],
+    "imagen": "imagenes/donisue3usa.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+  {
+    "id": "DV-094 TALLA 41",
+    "modelo": "Kyrie Infinity 'South Beach'",
+    "marca": "Nike",
+    "precio": 130,
+    "tallas": [41],
+    "imagen": "imagenes/kyriesouttail41infinity.jpg",
+    "nuevo": true,
+    "estado": "9.5/10"
+  },
+  {
+    "id": "DV-096 TALLA 44",
+    "modelo": "Kyrie Flytrap 4 'White'",
+    "marca": "Nike",
+    "precio": 115,
+    "tallas": [44],
+    "imagen": "imagenes/fly44whitwe.jpg",
+    "nuevo": true,
+    "estado": "8.8/10"
+  },
+
+
+
+
+
+
+
+  {
     "id": "DV-098 TALLA 42",
     "modelo": "Kobe 5 Protro 'Bruce Lee Alternate'",
     "marca": "Nike",
@@ -61,23 +169,6 @@
     "estado": "9/10"
   },
 
-
-
-
-
-
-
-
-  {
-    "id": "DV-092 TALLA 42",
-    "modelo": "Ja 3 'Coconut Milk'",
-    "marca": "Nike",
-    "precio": 195,
-    "tallas": [42],
-    "imagen": "imagenes/ja3milktail42.jpg",
-    "nuevo": true,
-    "estado": "9.9/10"
-  },
   {
     "id": "DV-091 TALLA 44",
     "modelo": "kyrie 7 Preheat 'Expressions'",
@@ -85,7 +176,7 @@
     "precio": 135,
     "tallas": [44],
     "imagen": "imagenes/kyrie7prehetail44.jpg",
-    "nuevo": true,
+    "nuevo": false,
     "estado": "8.5/10"
   },
   {
@@ -95,7 +186,7 @@
     "precio": 135,
     "tallas": [41],
     "imagen": "imagenes/underspawn3bluewhitetail41.jpg",
-    "nuevo": true,
+    "nuevo":false,
     "estado": "9.3/10"
   },
   {
@@ -105,7 +196,7 @@
     "precio": 190,
     "tallas": [41],
     "imagen": "imagenes/ae1lowpinktail41.jpg",
-    "nuevo": true,
+    "nuevo": false,
     "estado": "9.9/10"
   },
   {
@@ -247,16 +338,6 @@
     "imagen": "imagenes/kobecarbiantoi42.jpg",
     "nuevo": false,
     "estado": "9.5/10"
-  },
-  {
-    "id": "DV-074 TALLA 41",
-    "modelo": "Ja 3 'Spooky Season'",
-    "marca": "Nike",
-    "precio": 0,
-    "tallas": [41],
-    "imagen": "imagenes/ja3tail41grreen.jpg",
-    "nuevo": false,
-    "estado": "9.9/10"
   },
   {
     "id": "DV-073 TALLA 43",
@@ -550,26 +631,6 @@
     "estado": "9.9/10"
   },
   {
-    "id": "DV-044 TALLA 44",
-    "modelo": "Giannis Immortality 3 'Smoothie' ",
-    "marca": "Nike",
-    "precio": 160,
-    "tallas": [44],
-    "imagen": "imagenes/giannis3soti44.jpg",
-    "nuevo": false,
-    "estado": "9.9/10"
-  },
-  {
-    "id": "DV-043 TALLA 43",
-    "modelo": "BadFive 3 'White Orange'",
-    "marca": "Li-Ning",
-    "precio": 135,
-    "tallas": [43],
-    "imagen": "imagenes/badfive343.jpg",
-    "nuevo": false,
-    "estado": "9.8/10"
-  },
-  {
     "id": "DV-042 TALLA 43",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
     "marca": "Nike",
@@ -698,16 +759,6 @@
     "imagen": "imagenes/kobe4phlly.jpg",
     "nuevo": false,
     "estado": "9.8/10"
-  },
-  {
-    "id": "DV-029 TALLA 44",
-    "modelo": "Jordan 36 'Psychic Energy'",
-    "marca": "Nike",
-    "precio": 150,
-    "tallas": [44],
-    "imagen": "imagenes/jordan36piysi.jpg",
-    "nuevo": false,
-    "estado": "9.6/10"
   },
   {
     "id": "DV-028 TALLA 40",
@@ -900,16 +951,6 @@
     "estado": "8/10"
   },
   {
-    "id": "DV-009 TALLA 40",
-    "modelo": "Kyrie Flytrap 4 'Crimson Pulse'",
-    "marca": "Nike",
-    "precio": 120,
-    "tallas": [40],
-    "imagen": "imagenes/kyriefly4mango.jpg",
-    "nuevo": false,
-    "estado": "9.5/10"
-  },
-  {
     "id": "DV-008 TALLA 43",
     "modelo": "Kyrie Flytrap 3 'South Beach'",
     "marca": "Nike",
@@ -928,16 +969,6 @@
     "imagen": "imagenes/kobewhimam.jpg",
     "nuevo": false,
     "estado": "7/10"
-  },
-  {
-    "id": "DV-006 TALLA 43",
-    "modelo": "Scoot Zeros",
-    "marca": "Puma",
-    "precio": 115,
-    "tallas": [43],
-    "imagen": "imagenes/scootzerog.jpg",
-    "nuevo": false,
-    "estado": "9.9/10"
   },
   {
     "id": "DV-005 TALLA 41",
