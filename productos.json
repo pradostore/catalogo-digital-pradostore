@@ -9,16 +9,11 @@
     "nuevo": true,
     "estado": "9/10"
   },
-  {
-    "id": "DV-099 TALLA 44",
-    "modelo": "LeBron Witness 4 EP 'Team Orange'",
-    "marca": "Nike",
-    "precio": 135,
-    "tallas": [44],
-    "imagen": "imagenes/lebrowit4totalorangetail44.jpg",
-    "nuevo": true,
-    "estado": "9.8"
-  },
+  
+
+
+
+  
   {
     "id": "DV-098 TALLA 43",
     "modelo": "Kyrie Infinity 'Iris Whisper'",
@@ -49,16 +44,11 @@
     "nuevo": true,
     "estado": "8.7/10"
   },
-  {
-    "id": "DV-095 TALLA 44",
-    "modelo": "LeBron Witness 5 EP 'Clear Jade'",
-    "marca": "Nike",
-    "precio": 135,
-    "tallas": [44],
-    "imagen": "imagenes/LEBROWIT5TAIL44.jpg",
-    "nuevo": true,
-    "estado": "9.8/10"
-  },
+
+
+
+
+  
   {
     "id": "DV-094 TALLA 41",
     "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
