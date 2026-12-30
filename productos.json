@@ -1,5 +1,88 @@
 [
   {
+    "id": "DV-100 TALLA 44.5",
+    "modelo": "Kyrie 7 'Ripple Effect'",
+    "marca": "Nike",
+    "precio": 145,
+    "tallas": [44.5],
+    "imagen": "imagenes/ky7metaamosistail44medio.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+  {
+    "id": "DV-099 TALLA 44",
+    "modelo": "LeBron Witness 4 EP 'Team Orange'",
+    "marca": "Nike",
+    "precio": 135,
+    "tallas": [44],
+    "imagen": "imagenes/lebrowit4totalorangetail44.jpg",
+    "nuevo": true,
+    "estado": "9.8"
+  },
+  {
+    "id": "DV-098 TALLA 43",
+    "modelo": "Kyrie Infinity 'Iris Whisper'",
+    "marca": "Nike",
+    "precio": 135,
+    "tallas": [43],
+    "imagen": "imagenes/kyinfinityirirstail43.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-097 TALLA 42.5",
+    "modelo": "Kyrie Infinity 'Mother Nature & Father Time'",
+    "marca": "Nike",
+    "precio": 135,
+    "tallas": [42.5],
+    "imagen": "imagenes/kyinfytaial42medioB.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-096 TALLA 43",
+    "modelo": "Jordan XXXVII 'Black Hot Punch'",
+    "marca": "Nike",
+    "precio": 110,
+    "tallas": [43],
+    "imagen": "imagenes/jordan37blapunchtail43.jpg",
+    "nuevo": true,
+    "estado": "8.7/10"
+  },
+  {
+    "id": "DV-095 TALLA 44",
+    "modelo": "LeBron Witness 5 EP 'Clear Jade'",
+    "marca": "Nike",
+    "precio": 135,
+    "tallas": [44],
+    "imagen": "imagenes/LEBROWIT5TAIL44.jpg",
+    "nuevo": true,
+    "estado": "9.8/10"
+  },
+  {
+    "id": "DV-094 TALLA 41",
+    "modelo": "Kyrie Infinity 'Chinese New Year (2022)'",
+    "marca": "Nike",
+    "precio": 120,
+    "tallas": [41],
+    "imagen": "imagenes/kyinfynyc22tail41.jpg",
+    "nuevo": true,
+    "estado": "9.5/10"
+  },
+  {
+    "id": "DV-093 TALLA 45",
+    "modelo": "Kyrie 6 'Neon Graffiti",
+    "marca": "Nike",
+    "precio": 130,
+    "tallas": [45],
+    "imagen": "imagenes/kyrie6graditail45.jpg",
+    "nuevo": true,
+    "estado": "9/10"
+  },
+
+
+
+  {
     "id": "DV-092 TALLA 43",
     "modelo": "Kyrie Infinity 'South Beach'",
     "marca": "Nike",
